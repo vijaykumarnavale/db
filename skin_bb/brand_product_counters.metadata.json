@@ -1,0 +1,1 @@
+{"indexes":[{"v":{"$numberInt":"2"},"key":{"_id":{"$numberInt":"1"}},"name":"_id_"}],"uuid":"359e186ceca54f238d97e1dd60664e52","collectionName":"brand_product_counters","type":"collection"}

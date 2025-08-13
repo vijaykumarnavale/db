@@ -1,0 +1,1 @@
+{"indexes":[{"v":{"$numberInt":"2"},"key":{"_id":{"$numberInt":"1"}},"name":"_id_"}],"uuid":"87d59ca482f94c6885038c16cc8a0ad8","collectionName":"earning_histories","type":"collection"}

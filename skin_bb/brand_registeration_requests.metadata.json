@@ -1,0 +1,1 @@
+{"indexes":[{"v":{"$numberInt":"2"},"key":{"_id":{"$numberInt":"1"}},"name":"_id_"}],"uuid":"bcb2e2e95aef4621ae7057f3325ee1a5","collectionName":"brand_registeration_requests","type":"collection"}

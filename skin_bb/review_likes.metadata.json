@@ -1,0 +1,1 @@
+{"indexes":[{"v":{"$numberInt":"2"},"key":{"_id":{"$numberInt":"1"}},"name":"_id_"},{"v":{"$numberInt":"2"},"key":{"reviewId":{"$numberInt":"1"}},"name":"reviewId_1","background":true}],"uuid":"3188c87ce2de49e9b990354065fc1364","collectionName":"review_likes","type":"collection"}

@@ -1,0 +1,1 @@
+{"indexes":[{"v":{"$numberInt":"2"},"key":{"_id":{"$numberInt":"1"}},"name":"_id_"},{"v":{"$numberInt":"2"},"key":{"naturality":{"$numberInt":"1"}},"name":"naturality_1","background":true,"unique":true}],"uuid":"4ca6139676624d64af3649d0fdb94b10","collectionName":"naturalities","type":"collection"}

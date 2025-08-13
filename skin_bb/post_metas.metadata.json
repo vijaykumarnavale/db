@@ -1,0 +1,1 @@
+{"indexes":[{"v":{"$numberInt":"2"},"key":{"_id":{"$numberInt":"1"}},"name":"_id_"},{"v":{"$numberInt":"2"},"key":{"postId":{"$numberInt":"1"}},"name":"postId_1","background":true}],"uuid":"0982d1f34f9d49cdb7dd949a706c33df","collectionName":"post_metas","type":"collection"}

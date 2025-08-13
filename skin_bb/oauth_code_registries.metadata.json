@@ -1,0 +1,1 @@
+{"indexes":[{"v":{"$numberInt":"2"},"key":{"_id":{"$numberInt":"1"}},"name":"_id_"},{"v":{"$numberInt":"2"},"key":{"expiresAt":{"$numberInt":"1"}},"name":"expiresAt_1","background":true,"expireAfterSeconds":{"$numberInt":"300"}}],"uuid":"0e7cee43d7f14056bf13199a8311a1cf","collectionName":"oauth_code_registries","type":"collection"}

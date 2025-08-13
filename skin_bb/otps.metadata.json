@@ -1,0 +1,1 @@
+{"indexes":[{"v":{"$numberInt":"2"},"key":{"_id":{"$numberInt":"1"}},"name":"_id_"},{"v":{"$numberInt":"2"},"key":{"expiresAt":{"$numberInt":"1"}},"name":"expiresAt_1","background":true,"expireAfterSeconds":{"$numberInt":"300"}}],"uuid":"088bf302659f4bf7a3b84547009411a9","collectionName":"otps","type":"collection"}

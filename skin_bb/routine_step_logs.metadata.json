@@ -1,0 +1,1 @@
+{"indexes":[{"v":{"$numberInt":"2"},"key":{"_id":{"$numberInt":"1"}},"name":"_id_"},{"v":{"$numberInt":"2"},"key":{"routineStepId":{"$numberInt":"1"}},"name":"routineStepId_1","background":true}],"uuid":"a05b4d7f99004362a033506dd6f1dbf8","collectionName":"routine_step_logs","type":"collection"}

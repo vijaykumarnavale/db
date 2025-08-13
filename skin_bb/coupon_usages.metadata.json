@@ -1,0 +1,1 @@
+{"indexes":[{"v":{"$numberInt":"2"},"key":{"_id":{"$numberInt":"1"}},"name":"_id_"},{"v":{"$numberInt":"2"},"key":{"userId":{"$numberInt":"1"}},"name":"userId_1","background":true},{"v":{"$numberInt":"2"},"key":{"couponId":{"$numberInt":"1"}},"name":"couponId_1","background":true}],"uuid":"d76ee6d9fbd44fee94025f93c886c193","collectionName":"coupon_usages","type":"collection"}
